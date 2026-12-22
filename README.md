@@ -9,7 +9,7 @@ context, so whatever your auth middleware stored there is at hand.
 go get github.com/hibira-io/gin
 ```
 
-Go 1.21 or later. The core client is
+Go 1.25 or later. The core client is
 [`github.com/hibira-io/go`](https://github.com/hibira-io/go); this module adds only the Gin glue.
 
 ```go
@@ -85,4 +85,4 @@ MIT
 
 ## 中文摘要
 
-Gin 專用模組：pusher-js 的頻道授權與使用者登入端點、webhook 與 Approvals callback 驗證、等候室 middleware。callback 拿到 `*gin.Context`，可以直接讀取登入 middleware 存的使用者。需要 Go 1.21 以上。
+Gin 專用模組：pusher-js 的頻道授權與使用者登入端點、webhook 與 Approvals callback 驗證、等候室 middleware。callback 拿到 `*gin.Context`，可以直接讀取登入 middleware 存的使用者。需要 Go 1.25 以上。
